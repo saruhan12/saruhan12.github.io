@@ -99,6 +99,38 @@
 
     .skills b { display: inline-block; min-width: 140px; }
 
+    /* Mobile styles - stack layout on small screens */
+    @media (max-width: 600px) {
+      .cv-item {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .cv-item > div:last-child {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 12px;
+        margin-top: 4px;
+      }
+
+      .cv-item-date,
+      .cv-item-loc {
+        text-align: left;
+        white-space: normal;
+        font-size: 13px;
+      }
+
+      .skills b {
+        min-width: auto;
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      .cv-bullets {
+        padding-left: 16px;
+      }
+    }
+
     @media (min-width: 860px) {
       .cv-grid {
         grid-template-columns: 1.05fr 0.95fr;
