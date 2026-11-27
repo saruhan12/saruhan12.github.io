@@ -47,6 +47,13 @@ body {
   color: var(--text);
 }
 
+.name .initial {
+  font-family: "UnifrakturCook", "UnifrakturMaguntia", serif;
+  font-weight: 700;
+  font-size: 1.25em;
+  line-height: 1;
+}
+
 /* ================= NAV ================= */
 
 .nav {
@@ -59,19 +66,19 @@ body {
   text-decoration: none;
   color: var(--muted);
   padding: 6px 10px;
-  border: 1px solid var(--border);
+  border: none;
   border-radius: 10px;
-  transition: color 0.15s ease, border-color 0.15s ease;
+  font-weight: 400;
+  transition: color 0.15s ease;
 }
 
 .nav a:hover {
   color: var(--accent-hover);
-  border-color: var(--accent);
+  font-weight: 700;
 }
 
 .nav a.active {
   color: var(--text);
-  border-color: var(--accent);
 }
 
 /* ================= ASCII HORSE ================= */
@@ -84,10 +91,10 @@ body {
   margin: 0;
   padding: 10px 12px;
 
-  background: var(--panel-2);
+  background: var(--bg);
   color: var(--muted);
 
-  border: 1px solid var(--border);
+  border: none;
   border-radius: 12px;
 
   overflow: hidden;
@@ -105,8 +112,8 @@ body {
 /* ================= CARDS ================= */
 
 .card {
-  background: var(--panel);
-  border: 1px solid var(--border);
+  background: var(--bg);
+  border: none;
   border-radius: 14px;
   padding: 16px;
 }

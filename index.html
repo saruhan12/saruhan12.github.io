@@ -9,10 +9,11 @@
 <body>
   <header class="header">
     <div class="brand">
-      <div class="name">Saruhan Mete Gürbüz</div>
+      <div class="name"><span class="initial">S</span>aruhan Mete Gürbüz</div>
       <nav class="nav">
         <a href="index.html">Home</a>
         <a href="cv.html">CV</a>
+        <a href="projects.html">Projects</a>
         <a href="publications.html">Publications</a>
       </nav>
     </div>
@@ -22,142 +23,16 @@
 
   <main class="main">
     <div class="card">
-      <h1>Home</h1>
       <p>
-      Hi, I'm <b>Saruhan Mete Gürbüz</b>, an M1 student in the Computational Neuroscience &amp; AI track of the Cog-SUP
+      Hi, I'm <b>Saruhan Mete Gürbüz</b>, an M2 student in the Computational Neuroscience &amp; AI track of the Cog-SUP
       master's program jointly run by Sorbonne Université and Université Paris Cité. 
       I'm interested in understanding how neural systems and learning algorithms implement computation,
-      and how these mechanisms give rise to behavior in agents. To this end, I aim to use and develop state of the art Machine Learning methods, and mainly interested in probabilistic frameworks such as Variational Autoencoders. I am currently doing an internship at INM/INSERM(Computational Brain Team) under Joao Barbosa and Philippe Domenech, where I am working on a foundation model for decoding monoamine concentrations from FSCV time series data. 
-      Below are selected projects I have worked on or am currently developing.
+      and how these mechanisms give rise to behavior in agents. To this end, I aim to use and develop state of the art machine learning methods, and mainly interested in probabilistic frameworks. 
+      I am currently doing an internship at Institut des Systémes Intelligents et Robots(ISIR) under Heike Stein, where I am working on modelling M1 dynamics during sequential reaching task using Gaussian Process state-space models (GP-SSMs). 
       </p>
 
-      <p>
-      <b>Contact:</b> <a href="mailto:saruhangrbz@gmail.com">saruhangrbz@gmail.com</a>
-      </p>
+    
     </div>
-    <div class="card">
-  <h1>Selected Projects</h1>
-
-  <div class="project-list">
-
-    <div class="project">
-      <h3>Motor Cortex Population Dynamics Analysis</h3>
-      <div class="meta">
-        <span class="tag">Neuroscience</span>
-        <span class="tag">jPCA</span>
-        <span class="tag">Tensor Decomposition</span>
-        <span>Dec 2025 – Present</span>
-        <span>·</span>
-        <span>Personal project</span>
-      </div>
-
-      <p>
-        Built analysis pipeline for MC_RTT dataset to study rotational dynamics in motor cortex populations. Implemented noise injection experiments to test robustness of jPCA-extracted manifolds. Applied sliceTCA to demix covariability classes before trajectory analysis.
-      </p>
-      <div class="links">
-        <a href="https://github.com/saruhan12/neural_manifolds_MotorCortex" target="_blank" rel="noopener">Code</a>
-      </div>
-      <details>
-        <summary>More details</summary>
-        <div>
-          <ul>
-            <li>Analysis pipeline for studying rotational dynamics in motor cortex populations.</li>
-            <li>Noise injection experiments to test manifold robustness.</li>
-            <li>Applied tensor decomposition (sliceTCA) to demix covariability classes.</li>
-          </ul>
-        </div>
-      </details>
-    </div>
-
-    <div class="project">
-      <h3>Bayesian Agent Learning &amp; Inference</h3>
-      <div class="meta">
-        <span class="tag">Bayesian Inference</span>
-        <span class="tag">Cognitive Modeling</span>
-        <span>Sept 2025 – Dec 2025</span>
-        <span>·</span>
-        <span>Course Project</span>
-      </div>
-
-      <p>
-        Inferred Bayesian agent priors using analytical and maximum likelihood methods. Developed algorithms to infer learning rules governing belief updates.
-      </p>
-      <div class="links">
-        <a href="https://github.com/saruhan12/bayesian_agent_prior_est" target="_blank" rel="noopener">Code</a>
-      </div>
-      <details>
-        <summary>More details</summary>
-        <div>
-          <ul>
-            <li>Course project in Bayesian modeling of brain and behavior.</li>
-            <li>Analytical and maximum likelihood inference methods.</li>
-            <li>Algorithm development for learning rule inference.</li>
-          </ul>
-        </div>
-      </details>
-    </div>
-
-    <div class="project">
-      <h3>GINE–VGAE for FDG-PET Alzheimer's Diagnosis</h3>
-      <div class="meta">
-        <span class="tag">Graph ML</span>
-        <span class="tag">Neuroimaging</span>
-        <span class="tag">PyTorch</span>
-        <span>Oct 2024 – Jun 2025</span>
-        <span>·</span>
-        <span><b>93.8% acc</b>, <b>0.937 F1</b></span>
-      </div>
-
-      <p>
-        Edge-informed variational graph autoencoder for PET-based Alzheimer’s classification, published at IEEE IPTA 2025.
-      </p>
-
-      <div class="links">
-        <a href="https://ieeexplore.ieee.org/document/11222021" target="_blank" rel="noopener">Paper</a>
-        <a href="https://github.com/saruhan12/GINE_VGAE_for_AD_Classification" target="_blank" rel="noopener">Code</a>
-      </div>
-
-      <details>
-        <summary>More details</summary>
-        <div>
-          <ul>
-            <li>Used ADNI FDG-PET Data, implemented graphs where each ROI is a node.</li>
-            <li>Implemented graph preprocessing(pruned unimportant edges via NBS)</li>
-            <li>Key design choice: edge features included in encoding layer of VGAE.</li>
-            <li>Working on interpretability of the results and extending the framework.</li>
-          </ul>
-        </div>
-      </details>
-    </div>
-
-    <div class="project">
-      <h3>Recommender System from Web-scraped Reviews</h3>
-      <div class="meta">
-        <span class="tag">NLP</span>
-        <span class="tag">Recommenders</span>
-        <span class="tag">Data pipeline</span>
-        <span>Oct 2023 – Jan 2025</span>
-        <span>·</span>
-        <span>TÜBİTAK project</span>
-      </div>
-
-      <p>
-        Built a sentiment-analysis-driven recommendation model using web-scraped review data.
-      </p>
-
-      <details>
-        <summary>More details</summary>
-        <div>
-          <ul>
-            <li>Scraping + cleaning + labeling strategy.</li>
-            <li>Modeling choices and evaluation setup.</li>
-          </ul>
-        </div>
-      </details>
-    </div>
-
-  </div>
-</div>
   </main>
 
     <script src="assets/frames.js"></script>

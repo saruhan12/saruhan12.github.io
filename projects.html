@@ -4,17 +4,20 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
   <header class="header">
     <div class="brand">
-      <div class="name">Saruhan Mete Gürbüz</div>
+      <div class="name"><span class="initial">S</span>aruhan Mete Gürbüz</div>
       <nav class="nav">
         <a href="index.html">Home</a>
         <a href="cv.html">CV</a>
-        <a href="publications.html">Publications</a>
         <a href="projects.html">Projects</a>
+        <a href="publications.html">Publications</a>
       </nav>
     </div>
 
@@ -23,12 +26,67 @@
 
   <main class="main">
     <div class="card">
-      <h1>Projects</h1>
-      <ul>
-        <li>Project A</li>
-        <li>Project B</li>
-        <li>Project C</li>
-      </ul>
+      <h1>Selected Projects</h1>
+
+      <div class="project-list">
+
+    <div class="project">
+      <h3>Motor Cortex Dynamics During Sequential Reaching Task</h3>
+      <div class="meta">
+        <span class="tag">Neuroscience</span>
+        <span class="tag">jPCA</span>
+        <span class="tag">Tensor Decomposition</span>
+        <span>Dec 2025 – Present</span>
+        <span>·</span>
+        <span>Personal project</span>
+      </div>
+
+      <p>
+        Building a continious mixture of states model for studying the naturalistic reaching dynamics of macaque M1.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Bayesian Agent Learning &amp; Inference</h3>
+      <div class="meta">
+        <span class="tag">Bayesian Inference</span>
+        <span class="tag">Cognitive Modeling</span>
+        <span>Sept 2025 – Dec 2025</span>
+        <span>·</span>
+        <span>Course Project</span>
+      </div>
+
+      <p>
+        Inferred Bayesian agent priors using analytical and maximum likelihood methods. Developed algorithms to infer learning rules governing belief updates.
+      </p>
+      <div class="links">
+        <a href="https://github.com/saruhan12/bayesian_agent_prior_est" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>GINE–VGAE for FDG-PET Alzheimer's Diagnosis</h3>
+      <div class="meta">
+        <span class="tag">Graph ML</span>
+        <span class="tag">Neuroimaging</span>
+        <span class="tag">PyTorch</span>
+        <span>Oct 2024 – Jun 2025</span>
+        <span>·</span>
+        <span><b>93.8% acc</b>, <b>0.937 F1</b></span>
+      </div>
+
+      <p>
+        Edge-informed variational graph autoencoder for PET-based Alzheimer’s classification, published at IEEE IPTA 2025.
+      </p>
+
+      <div class="links">
+        <a href="https://ieeexplore.ieee.org/document/11222021" target="_blank" rel="noopener">Paper</a>
+        <a href="https://github.com/saruhan12/GINE_VGAE_for_AD_Classification" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+
+
+      </div>
     </div>
   </main>
 

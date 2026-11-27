@@ -4,6 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/style.css" />
 
   <style>
@@ -147,10 +150,11 @@
 <body>
   <header class="header">
     <div class="brand">
-      <div class="name">Saruhan Mete Gürbüz</div>
+      <div class="name"><span class="initial">S</span>aruhan Mete Gürbüz</div>
       <nav class="nav">
         <a href="index.html">Home</a>
         <a href="cv.html">CV</a>
+        <a href="projects.html">Projects</a>
         <a href="publications.html">Publications</a>
       </nav>
     </div>
@@ -204,41 +208,21 @@
 
         <!-- FULL WIDTH -->
         <section class="cv-section span-2">
-          <h2>Publications</h2>
-
-          <div class="cv-item">
-            <div>
-              <p class="cv-item-title">An Edge Feature Inclusive Variational Graph Autoencoder for PET-Driven Alzheimer's Diagnosis</p>
-              <p class="cv-item-sub">
-                <b>Gürbüz, S. M.</b>, Adel, M. — 2025 14th International Conference on Image Processing, Theory, Tools &amp; Applications (IPTA), Istanbul, Türkiye, pp. 1–4.
-                DOI:
-                <a href="https://ieeexplore.ieee.org/document/11222021" target="_blank" rel="noopener">
-                  10.1109/IPTA66025.2025.11222021
-                </a>
-              </p>
-            </div>
-            <div>
-              <div class="cv-item-date">2025</div>
-              <div class="cv-item-loc">IPTA</div>
-            </div>
-          </div>
-        </section>
-
-        <section class="cv-section span-2">
           <h2>Research &amp; Projects</h2>
 
           <div class="cv-item">
             <div>
               <p class="cv-item-title">Motor Cortex Population Dynamics Analysis</p>
-              <p class="cv-item-sub">Personal project</p>
+              <p class="cv-item-sub">Reseach Intern - ISIR, Sorbonne Université</p>
               <ul class="cv-bullets">
-                <li>Built analysis pipeline for MC_RTT dataset to study rotational dynamics in motor cortex populations.</li>
-                <li>Implemented noise injection experiments to test robustness of jPCA-extracted manifolds.</li>
-                <li>Applied sliceTCA to demix covariability classes before trajectory analysis.</li>
+                <li>It is known that during sequential reaching tasks, the prepatory and execution activity happen in tandem, this requires more expressive and complex models.</li>
+                <li>The lack of a streotyped trial structure makes it hard to infer on the dynamics as a whole.</li>
+                <li>Switching dynamical models are failing to learn the latent dynamics and explain behavior.</li>
+                <li>Supervisors: Heike Stein</li>
               </ul>
             </div>
             <div>
-              <div class="cv-item-date">Dec 2025 – Present</div>
+              <div class="cv-item-date">Sep 2026 – Present</div>
               <div class="cv-item-loc">Paris, France</div>
             </div>
           </div>
@@ -248,12 +232,12 @@
               <p class="cv-item-title">FSCV Neuromodulator Decoding</p>
               <p class="cv-item-sub">Research Intern — INM/UNICOG</p>
               <ul class="cv-bullets">
-                <li>Developing deep learning models for FSCV to decode monoamine concentrations from noisy time series recordings.</li>
+                <li>Developed deep learning models for FSCV to decode monoamine concentrations from noisy time series recordings.</li>
                 <li>Supervisors: Joao Barbosa, Philippe Domenech</li>
               </ul>
             </div>
             <div>
-              <div class="cv-item-date">Jan 2026 – Present</div>
+              <div class="cv-item-date">Jan 2026 – Sep 2026</div>
               <div class="cv-item-loc">Paris, France</div>
             </div>
           </div>
@@ -288,6 +272,26 @@
               <div class="cv-item-loc">Paris, France</div>
             </div>
           </div>
+          <div class="project">
+
+          <div class="cv-item">
+            <div>
+              <p class="cv-item-title">Recommender System from Web-scraped Reviews</p>
+              <p class="cv-item-sub">TÜBİTAK Project</p>
+              <ul class="cv-bullets">
+                <li>Built a sentiment-analysis-driven recommendation model using web-scraped review data.</li>
+                <li>Scraping + cleaning + labeling strategy.</li>
+                <li>Modeling choices and evaluation setup.</li>
+                <li>Compared different sentiment analysis strategies and evaluated their impact on the reccomendation accuracy.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="cv-item-date">Oct 2023 – Jan 2025</div>
+              <div class="cv-item-loc">Paris, France</div>
+            </div>
+          </div>
+          <div class="project">
+      
         </section>
 
       </div>
